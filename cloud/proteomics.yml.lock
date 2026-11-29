@@ -50,17 +50,20 @@ tools:
   owner: galaxyp
   revisions:
   - 06cca574e337
+  - 2bfbe496fa7c
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_featurefindermultiplex
   owner: galaxyp
   revisions:
+  - 6e63111c9500
   - c9b2a5022d9e
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_msgfplusadapter
   owner: galaxyp
   revisions:
+  - 4e87a8070bb3
   - 810779f0cf49
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
@@ -68,23 +71,27 @@ tools:
   owner: galaxyp
   revisions:
   - 0693b186f39e
+  - b8d6cd945f8d
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_falsediscoveryrate
   owner: galaxyp
   revisions:
   - 4138acdeedfb
+  - 744657c4bb0f
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_idmapper
   owner: galaxyp
   revisions:
+  - 4e6b682b1ee0
   - ea02403ff738
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_metaprosip
   owner: galaxyp
   revisions:
+  - 527f616d25c8
   - 5f72a8fa935d
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics

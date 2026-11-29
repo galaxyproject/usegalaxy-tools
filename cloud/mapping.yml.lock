@@ -61,6 +61,7 @@ tools:
 - name: rgrnastar
   owner: iuc
   revisions:
+  - 090ac6a3da21
   - 2055c2667eb3
   - 4014de1b6daf
   - 53255f6eecfc
@@ -87,6 +88,7 @@ tools:
   - 9b1940be9da1
   - a00cceb45700
   - a2f232ff85ed
+  - b830e245c413
   - d164ab7942cc
   - eec9494fdafa
   tool_panel_section_id: mapping

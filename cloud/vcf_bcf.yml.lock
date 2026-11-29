@@ -6,6 +6,7 @@ tools:
 - name: bcftools_consensus
   owner: iuc
   revisions:
+  - 1df5daae11ed
   - 5490a1c40d58
   - 8aa352093d73
   - 9a260f6fab93
@@ -20,6 +21,7 @@ tools:
   - 672b6c02fbc7
   - 68d04cd5d35a
   - 7b4454382d39
+  - b303ce48d7d3
   - d1ffe13f696e
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -27,6 +29,7 @@ tools:
   owner: iuc
   revisions:
   - '365325116147'
+  - 63f55d6d027d
   - c72d6d81f3c2
   - dd72ff87cfd0
   - f203ea355bc8
@@ -39,6 +42,7 @@ tools:
   - 288d47b99a01
   - 4bbdf586aeff
   - 68736d355615
+  - 6b6eaa54a4ff
   - cfd81f17580b
   - fec517907949
   tool_panel_section_id: vcf_bcf
@@ -46,6 +50,7 @@ tools:
 - name: bcftools_norm
   owner: iuc
   revisions:
+  - 1b9d272d667b
   - 262d695b5456
   - 271965b55437
   - 5226c31ac6d3
@@ -61,6 +66,7 @@ tools:
   revisions:
   - 2261ddc23215
   - 2c80b0d6bde0
+  - 318fe1d30b8f
   - 42ea0834eacb
   - ed4ea9de1791
   - fb631fd605e8
@@ -72,6 +78,7 @@ tools:
   - 433f1673736a
   - 793ae03deb13
   - 8b260d252ff4
+  - be4ec896d051
   - dfef7a353ed0
   - fe8a50b18a1a
   tool_panel_section_id: vcf_bcf
@@ -81,6 +88,7 @@ tools:
   revisions:
   - 01d6b7d6365e
   - 2b7e7aa56527
+  - 55b81de8596e
   - 61dfbc82ffc8
   - ccb83bf54de0
   - f1cf96bb95c6
@@ -92,6 +100,7 @@ tools:
   - 394dbf428c7b
   - 8abfcd1a6949
   - a730269af659
+  - b50ea3467c57
   - d4fb37427a61
   - f319f4089d5e
   tool_panel_section_id: vcf_bcf
@@ -104,6 +113,7 @@ tools:
   - 77ef94662f08
   - ade0d3c3ec1c
   - dadbd61dc4cf
+  - f2f5d45e3bca
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_mpileup
@@ -113,6 +123,7 @@ tools:
   - 0dbff46d5a1b
   - 2776f8e0a1d3
   - 43f0efd586c4
+  - 61b171ed53b5
   - cd06642e9c20
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -124,6 +135,7 @@ tools:
   - bf235558f2cf
   - e52c0cfa25c4
   - eed37e76acd1
+  - f85eb1b3d863
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_concat
@@ -132,6 +144,7 @@ tools:
   - 05f317e50e61
   - 2844fbbcaa92
   - 3d0090b86c7a
+  - 65595c20844e
   - c3c930926708
   - d40d4bf05718
   tool_panel_section_id: vcf_bcf
@@ -140,6 +153,7 @@ tools:
   owner: iuc
   revisions:
   - 012656fd329f
+  - 407be6744cd4
   - 506cb7ed2a11
   - 685f181d5378
   - a20d6492132d
@@ -151,6 +165,7 @@ tools:
   revisions:
   - 0191cb8fb3da
   - 42345cc2c76e
+  - 62a46e731ea1
   - 776ad0b21536
   - b6a0766aec3b
   - bc5332d47b1c
@@ -162,6 +177,7 @@ tools:
   - 2331ddcbd5aa
   - 9ef52d95114b
   - a0b1c0bdfa5a
+  - aa3b39d2a7f6
   - b69c8f031de3
   - b7432d10bd2d
   tool_panel_section_id: vcf_bcf
@@ -171,6 +187,7 @@ tools:
   revisions:
   - 591cc8518033
   - 7aea930ab6cc
+  - 89a5368babd2
   - b17394940c7a
   - d87658262215
   - fcf941c241cc
@@ -183,12 +200,14 @@ tools:
   - 582f8b13873d
   - 69ad30be1a8b
   - a12844ca467a
+  - daacf86ef5c5
   - ecb9cfd7b005
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_plugin_fill_tags
   owner: iuc
   revisions:
+  - 126441030fe2
   - 26657b72001e
   - 726af0d7c6ec
   - b10d1510fa84
@@ -204,6 +223,7 @@ tools:
   - 3d21f507fc5d
   - 60e73d60fe1a
   - 6de9e8a3619b
+  - 9f504b8ef13e
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_merge
@@ -211,6 +231,7 @@ tools:
   revisions:
   - 52f6b7ac3739
   - 5b006286a458
+  - 8a617658cabe
   - b7b097acc0b1
   - d3286f971e89
   - e03f2f3ac3a9
@@ -220,6 +241,7 @@ tools:
   owner: iuc
   revisions:
   - 3c3b4af46dd6
+  - 6b8dc8b2e22f
   - acfd6984d130
   - b76adb2f1c51
   - f44f646aa172
@@ -232,6 +254,7 @@ tools:
   - 072f606e2e69
   - 07396b423218
   - 5e9fb41c56a4
+  - 6ee0065a5eef
   - 89be90465e11
   - c277260d3fab
   tool_panel_section_id: vcf_bcf
@@ -244,11 +267,13 @@ tools:
   - 1a2ef636f48e
   - 23680a42e149
   - 2a7d7ee53975
+  - 45076ee0438a
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_filter
   owner: iuc
   revisions:
+  - 166d21fae98e
   - 1c7dee9f0bf8
   - 3502f0e1f0e4
   - 46fcafba49ec
@@ -260,6 +285,7 @@ tools:
   owner: iuc
   revisions:
   - 13fe5ac0fe2e
+  - 52e80e381c79
   - 633588f5cf1b
   - 9f69e7d58d03
   - d237eaef451f
@@ -272,6 +298,7 @@ tools:
   - 06eaadeffb7d
   - 2c372041ed8c
   - 403553ae19f6
+  - 56b2ff2b3eb0
   - af15465b9923
   - b79aae13e613
   tool_panel_section_id: vcf_bcf
@@ -284,6 +311,7 @@ tools:
   - 46727367e2f5
   - 5c232a738c74
   - 66520720289f
+  - 7e177dfd2ad0
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_query
@@ -294,6 +322,7 @@ tools:
   - 623fa53e4208
   - a9f66225bacd
   - c9c5718edc19
+  - caa6224bafa9
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_plugin_tag2tag
@@ -303,6 +332,7 @@ tools:
   - 4e4f9c001b11
   - 9268b0ad92af
   - 95e370911d4c
+  - a3e05c1e6c1f
   - bdfdf5f6e950
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
