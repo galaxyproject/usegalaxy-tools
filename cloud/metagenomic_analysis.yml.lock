@@ -114,6 +114,7 @@ tools:
 - name: binette
   owner: iuc
   revisions:
+  - 01ac21118fbe
   - 15dba9749732
   - 1d97ddbc3464
   - 37ab2cfedac4
@@ -188,6 +189,7 @@ tools:
   owner: iuc
   revisions:
   - 05d7672c6bed
+  - 231b30eda515
   - 27ac516ba719
   - 5029fd9d572e
   - 738474880da8
@@ -206,6 +208,7 @@ tools:
 - name: dada2_plotqualityprofile
   owner: iuc
   revisions:
+  - 1b969ca2ef94
   - 4e469b758915
   - 51971db051ba
   - 8ff0155d0992
@@ -218,6 +221,7 @@ tools:
   owner: iuc
   revisions:
   - 00e0347751b1
+  - 23b2d398b1af
   - 6be249bfd55b
   - 81fc1ff02788
   - ad574c1621ac
@@ -233,6 +237,7 @@ tools:
   - 68129ce1c59b
   - 9e5c3d358b2c
   - a14a18a47c36
+  - d1a003b4d2e2
   - dd6572434618
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -245,6 +250,7 @@ tools:
   - b35a5e8ff0fe
   - b762f4d54f78
   - d16fa2560df4
+  - e510329b16f0
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: dada2_mergepairs
@@ -255,6 +261,7 @@ tools:
   - 46680b007c51
   - 646c58820267
   - a35c40af067f
+  - b4a21f7f465e
   - c920e1400f98
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -265,6 +272,7 @@ tools:
   - 88677f452aea
   - aab8af79110e
   - ab69311d2da2
+  - d37ad8920437
   - d49e0de76bf5
   - ebd632e95aae
   tool_panel_section_id: metagenomic_analysis
@@ -274,6 +282,7 @@ tools:
   revisions:
   - 0a13d449d1bf
   - 4efeb75704c8
+  - 6a8ed6e9caa3
   - 6bd7c48ff6ed
   - a6ceb91124fa
   - ddf5bcfde13d
@@ -286,6 +295,7 @@ tools:
   - 213a3fda0b91
   - 256e7a119a95
   - 390bc2645138
+  - 635ee6ce366d
   - 86d6d6cda803
   - 9180d536e20d
   - dc4e8088b896
@@ -300,6 +310,7 @@ tools:
   - 9f306361a58e
   - ce4bfce70e64
   - e0aea8e800d7
+  - e26caf9a3e7e
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: mash_sketch
@@ -344,6 +355,7 @@ tools:
   owner: bgruening
   revisions:
   - 6c1ac7640090
+  - 6d7b96dcbdab
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: gtdb_to_taxdump
@@ -421,12 +433,14 @@ tools:
   owner: iuc
   revisions:
   - 68df6f185bb7
+  - f359b4d13e86
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: ampvis2_subset_samples
   owner: iuc
   revisions:
   - 492eb6dcfe5c
+  - 71a80b4cb6a2
   - 75a2a80e5ad0
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -442,6 +456,7 @@ tools:
   revisions:
   - 9742e8636a10
   - ad46c4548d8f
+  - c7fe57dbde22
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: ampvis2_heatmap
@@ -449,6 +464,7 @@ tools:
   revisions:
   - 3e5c1fdd0e45
   - 4a7449938377
+  - bf463d60535e
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: mmuphin
@@ -476,6 +492,7 @@ tools:
   revisions:
   - 0cdcf7e99b62
   - 1196fc76fdc2
+  - 152e01ce882f
   - 15c0c0d90c3f
   - 1e3323a44643
   - 20d92dc4c6cb
@@ -504,6 +521,7 @@ tools:
   owner: iuc
   revisions:
   - 1f688befbcdf
+  - 558456ba633f
   - 56ff60ec416d
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -516,6 +534,7 @@ tools:
 - name: samestr
   owner: iuc
   revisions:
+  - 0c91ae275f64
   - 66378faa1313
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis

@@ -407,6 +407,7 @@ tools:
 - name: chopin2
   owner: iuc
   revisions:
+  - 8ea9dc1b0bd9
   - ee6c2152e092
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning

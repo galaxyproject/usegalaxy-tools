@@ -56,6 +56,7 @@ tools:
   - 8f8c0fdd625d
   - 923dcc644832
   - 93dd15e13e6a
+  - a82bed364e1a
   - d0a337ddf062
   - d330b3082107
   - d9ae58b926fc
@@ -71,6 +72,7 @@ tools:
   - 83609ef746e9
   - 87d9511249cf
   - 8b9bf8b5157a
+  - ba87dc6946a1
   - cfaf5a405371
   - d99a178d1ab5
   - e1c3c2f2a834
@@ -81,6 +83,7 @@ tools:
   owner: iuc
   revisions:
   - 3d748954434b
+  - 4f52a1835164
   - 637e50759b72
   - 7e8c677a7b71
   - 9bd945a03d7b
@@ -110,6 +113,7 @@ tools:
   - 3a9aee9e3551
   - 688357ad5e61
   - 6f0d0c784f09
+  - 8d71879034eb
   - 9301df6f892d
   - a54b3bac44aa
   - afe044e6bc93
@@ -120,6 +124,7 @@ tools:
 - name: modify_loom
   owner: iuc
   revisions:
+  - 03a479581820
   - 05631436cdf1
   - 0ee9395e1eb2
   - 0f1aaff9b22d
@@ -303,6 +308,7 @@ tools:
   - 1744c9e24e38
   - 38db3fef7aad
   - 49ce1315722c
+  - 635795e8e2d4
   - 795751257d82
   - 8983e7a04ba7
   - a84a73471be7
@@ -314,6 +320,7 @@ tools:
 - name: scanpy_filter
   owner: iuc
   revisions:
+  - 28fca3c7f00d
   - 2e6029e47eb5
   - 460da6e084d4
   - 5813f9920877
@@ -337,6 +344,7 @@ tools:
   - c5d3684f7c4c
   - cc0596ccfa4c
   - d86cb2ce311b
+  - f096e702f7d4
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: scanpy_normalize
@@ -350,6 +358,7 @@ tools:
   - 9f354c7c8c92
   - ab55fe8030b6
   - c13b10841210
+  - cce57eeeaa54
   - e639abb0de92
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -359,6 +368,7 @@ tools:
   - 0185bd174ea0
   - 1072ce66b426
   - 16a1c3122996
+  - 3560333de511
   - 5a5468c0d26f
   - 62acdd96d4a0
   - 7f478b3258ec
@@ -372,6 +382,7 @@ tools:
   owner: iuc
   revisions:
   - 1849d1a3b69e
+  - 1d5d61a8f47b
   - 44b07303ee62
   - 458d4ab0f894
   - 80fe16f87825

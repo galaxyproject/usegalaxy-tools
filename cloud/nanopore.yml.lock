@@ -23,6 +23,7 @@ tools:
   - 643e0ff70be5
   - cb8dfd28c16f
   - cd11366d92cf
+  - e3c10e66ef8f
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore
 - name: medaka_consensus_pipeline
