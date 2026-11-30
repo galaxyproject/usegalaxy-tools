@@ -300,6 +300,12 @@ tools:
   - 6ae11314725d
   tool_panel_section_id: mapping
   tool_panel_section_label: Mapping
+- name: ucsc_chainstitchid
+  owner: richard-burhans
+  revisions:
+  - 5af62d1f16dd
+  tool_panel_section_id: mapping
+  tool_panel_section_label: Mapping
 - name: ucsc_chainprenet
   owner: iuc
   revisions:

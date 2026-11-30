@@ -48,6 +48,8 @@ tools:
   owner: iuc
 - name: ucsc_chainmergesort
   owner: richard-burhans
+- name: ucsc_chainstitchid
+  owner: richard-burhans
 - name: ucsc_chainprenet
   owner: iuc
 - name: ucsc_chainnet
