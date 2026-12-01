@@ -3,6 +3,12 @@ install_resolver_dependencies: false
 install_tool_dependencies: false
 tool_panel_section_label: Graph/Display Data
 tools:
+- name: plotly_parallel_coordinates_plot
+  owner: bgruening
+  revisions:
+  - 9958188c6195
+  tool_panel_section_id: graph_display_data
+  tool_panel_section_label: Graph/Display Data
 - name: ml_visualization_ex
   owner: bgruening
   revisions:
@@ -22,12 +28,6 @@ tools:
   - c7655b5a94af
   - c80db5d6fd8c
   - e88c782a127d
-  tool_panel_section_id: graph_display_data
-  tool_panel_section_label: Graph/Display Data
-- name: plotly_parallel_coordinates_plot
-  owner: bgruening
-  revisions:
-  - 9958188c6195
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: plotly_ml_performance_plots

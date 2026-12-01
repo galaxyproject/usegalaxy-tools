@@ -1,9 +1,9 @@
 tool_panel_section_label: FASTA/FASTQ
 tools:
-- name: find_subsequences
-  owner: bgruening
 - name: cutadapt
   owner: lparsons
+- name: find_subsequences
+  owner: bgruening
 - name: flash
   owner: iuc
 - name: fastp

@@ -1,9 +1,9 @@
 tool_panel_section_label: Assembly
 tools:
-- name: blobtoolkit
-  owner: bgruening
 - name: unicycler
   owner: iuc
+- name: blobtoolkit
+  owner: bgruening
 - name: quast
   owner: iuc
 - name: trinity_psc

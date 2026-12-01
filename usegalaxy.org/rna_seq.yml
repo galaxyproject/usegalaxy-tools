@@ -1,8 +1,8 @@
 tool_panel_section_label: RNA-seq
 tools:
-- name: limma_voom
-  owner: iuc
 - name: edger
+  owner: iuc
+- name: limma_voom
   owner: iuc
 - name: hisat2
   owner: iuc

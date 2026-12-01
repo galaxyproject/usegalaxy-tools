@@ -1,8 +1,8 @@
 tool_panel_section_label: Nanopore
 tools:
-- name: poretools_yield_plot
-  owner: iuc
 - name: poretools_winner
+  owner: iuc
+- name: poretools_yield_plot
   owner: iuc
 - name: poretools_times
   owner: iuc

@@ -1,8 +1,8 @@
 tool_panel_section_label: Imaging
 tools:
-- name: 2d_simple_filter
-  owner: imgteam
 - name: 2d_histogram_equalization
+  owner: imgteam
+- name: 2d_simple_filter
   owner: imgteam
 - name: 2d_auto_threshold
   owner: imgteam
