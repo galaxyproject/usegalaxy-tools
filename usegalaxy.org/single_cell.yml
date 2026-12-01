@@ -1,8 +1,8 @@
 tool_panel_section_label: Single-cell
 tools:
-- name: scanpy_plot
-  owner: iuc
 - name: scanpy_inspect
+  owner: iuc
+- name: scanpy_plot
   owner: iuc
 - name: scanpy_filter
   owner: iuc

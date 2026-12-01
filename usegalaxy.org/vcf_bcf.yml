@@ -1,8 +1,8 @@
 tool_panel_section_label: VCF/BCF
 tools:
-- name: vcffilter
-  owner: devteam
 - name: vcfdistance
+  owner: devteam
+- name: vcffilter
   owner: devteam
 - name: vcfselectsamples
   owner: devteam

@@ -3,29 +3,6 @@ install_resolver_dependencies: false
 install_tool_dependencies: false
 tool_panel_section_label: Single-cell
 tools:
-- name: scanpy_plot
-  owner: iuc
-  revisions:
-  - 0185bd174ea0
-  - 1072ce66b426
-  - 16a1c3122996
-  - 3560333de511
-  - 40812a65a78b
-  - 5a5468c0d26f
-  - 62acdd96d4a0
-  - 6adf98e782f3
-  - 6f5349dd5c49
-  - 70fa84e99463
-  - 7647e5cd1b8b
-  - 7f478b3258ec
-  - 95777145cb92
-  - 9a169729c9f9
-  - 9b0cdb8cf6be
-  - aa0c474463c2
-  - b1fec941382b
-  - f7446fd8d5e7
-  tool_panel_section_id: single_cell
-  tool_panel_section_label: Single-cell
 - name: scanpy_inspect
   owner: iuc
   revisions:
@@ -47,6 +24,29 @@ tools:
   - e4c99c83dfbf
   - f096e702f7d4
   - f54f0f0598ad
+  tool_panel_section_id: single_cell
+  tool_panel_section_label: Single-cell
+- name: scanpy_plot
+  owner: iuc
+  revisions:
+  - 0185bd174ea0
+  - 1072ce66b426
+  - 16a1c3122996
+  - 3560333de511
+  - 40812a65a78b
+  - 5a5468c0d26f
+  - 62acdd96d4a0
+  - 6adf98e782f3
+  - 6f5349dd5c49
+  - 70fa84e99463
+  - 7647e5cd1b8b
+  - 7f478b3258ec
+  - 95777145cb92
+  - 9a169729c9f9
+  - 9b0cdb8cf6be
+  - aa0c474463c2
+  - b1fec941382b
+  - f7446fd8d5e7
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: scanpy_filter

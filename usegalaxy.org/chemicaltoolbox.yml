@@ -1,8 +1,8 @@
 tool_panel_section_label: ChemicalToolBox
 tools:
-- name: chemical_data_sources
-  owner: bgruening
 - name: chemfp
+  owner: bgruening
+- name: chemical_data_sources
   owner: bgruening
 - name: get_pdb
   owner: bgruening
