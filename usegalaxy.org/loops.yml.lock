@@ -7,43 +7,51 @@ tools:
   owner: nekrut
   revisions:
   - 6901f429a17b
+  - b5cdd891df86
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_variationloop
   owner: nekrut
   revisions:
   - 02a7321cae72
+  - 209a453f3585
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_geneloop
   owner: nekrut
   revisions:
   - 509a7a2a8b59
+  - c32a5970c6e5
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_assemblyloop
   owner: nekrut
-  revisions: []
+  revisions:
+  - 602fc9409590
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_chrom_align
   owner: nekrut
-  revisions: []
+  revisions:
+  - 17461e1c0482
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_chromatinloop
   owner: nekrut
-  revisions: []
+  revisions:
+  - 29fa48290727
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_metaloop
   owner: nekrut
-  revisions: []
+  revisions:
+  - 96ccae7030f9
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_query
   owner: nekrut
   revisions:
   - b3c048eb2df3
+  - cc683b342a2d
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
