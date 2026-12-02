@@ -6,5 +6,13 @@ tools:
   owner: nekrut
 - name: focaloop_geneloop
   owner: nekrut
+- name: focaloop_assemblyloop
+  owner: nekrut
+- name: focaloop_chrom_align
+  owner: nekrut
+- name: focaloop_chromatinloop
+  owner: nekrut
+- name: focaloop_metaloop
+  owner: nekrut
 - name: focaloop_query
   owner: nekrut

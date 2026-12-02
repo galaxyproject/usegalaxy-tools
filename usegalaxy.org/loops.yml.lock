@@ -21,6 +21,26 @@ tools:
   - 509a7a2a8b59
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
+- name: focaloop_assemblyloop
+  owner: nekrut
+  revisions: []
+  tool_panel_section_id: loops
+  tool_panel_section_label: Loops
+- name: focaloop_chrom_align
+  owner: nekrut
+  revisions: []
+  tool_panel_section_id: loops
+  tool_panel_section_label: Loops
+- name: focaloop_chromatinloop
+  owner: nekrut
+  revisions: []
+  tool_panel_section_id: loops
+  tool_panel_section_label: Loops
+- name: focaloop_metaloop
+  owner: nekrut
+  revisions: []
+  tool_panel_section_id: loops
+  tool_panel_section_label: Loops
 - name: focaloop_query
   owner: nekrut
   revisions:
