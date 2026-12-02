@@ -343,6 +343,12 @@ tools:
   - 589f8ef21e58
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox
+- name: flipbook
+  owner: chemteam
+  revisions:
+  - b1a356f7e142
+  tool_panel_section_id: chemicaltoolbox
+  tool_panel_section_label: ChemicalToolBox
 - name: openbabel_addh
   owner: bgruening
   revisions:
