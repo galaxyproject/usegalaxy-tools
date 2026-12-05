@@ -541,6 +541,7 @@ tools:
 - name: rasusa
   owner: iuc
   revisions:
+  - 7486a70dcdd1
   - ab762feb3b1c
   tool_panel_section_id: fasta_fastq
   tool_panel_section_label: FASTA/FASTQ
