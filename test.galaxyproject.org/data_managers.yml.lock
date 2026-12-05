@@ -630,3 +630,9 @@ tools:
   - c456ae8354f2
   tool_panel_section_id: data_managers
   tool_panel_section_label: Data Managers
+- name: data_manager_ms2pip_models
+  owner: galaxyp
+  revisions:
+  - 4540857b40e0
+  tool_panel_section_id: data_managers
+  tool_panel_section_label: Data Managers
