@@ -137,6 +137,7 @@ tools:
 - name: medaka_variant
   owner: iuc
   revisions:
+  - 08b033151e5c
   - 0f5f4a208660
   - 16fc9856b20a
   - 19f3b583a9b3
@@ -156,6 +157,7 @@ tools:
   - 0413e62b757a
   - 18505fe2bdb1
   - 22f6a0e7424f
+  - 5972da718355
   - 682d1e2c8be4
   - 84dcccebad3d
   - b2aae698b9d3
@@ -186,6 +188,7 @@ tools:
   - 0e9e7fcdd543
   - 1ca4ce7241fd
   - 2c72b8c09a70
+  - 2d54f4700496
   - 35666d44fe7a
   - 72b5e9dda577
   - 79e9a869f40e
