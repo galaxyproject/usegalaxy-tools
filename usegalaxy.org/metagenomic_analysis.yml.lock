@@ -853,6 +853,7 @@ tools:
   - 53691cc6af0f
   - 53a019316350
   - 7209f32a9e9d
+  - 8b378cf02acd
   - 97b1540b4830
   - bef32ef81f43
   - c30adf839acd
@@ -1064,12 +1065,14 @@ tools:
   - 1d97ddbc3464
   - 37ab2cfedac4
   - 7834132949bc
+  - 8550c4b62403
   - 9053a39d7994
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: drep_compare
   owner: iuc
   revisions:
+  - 7f7689a53f0a
   - cef09cb5eaff
   - e5dc009367ef
   - f0334664a47b
@@ -1081,6 +1084,7 @@ tools:
   - 0ae93aa4f8fe
   - 76b57044069d
   - 8165eab19456
+  - 9bc211a24285
   - d730086e1432
   - f54e7b3da33c
   tool_panel_section_id: metagenomic_analysis
