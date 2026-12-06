@@ -6,6 +6,7 @@ tools:
 - name: medaka_variant
   owner: iuc
   revisions:
+  - 08b033151e5c
   - 0f5f4a208660
   - 16fc9856b20a
   - 43815fa60f3a
@@ -29,6 +30,7 @@ tools:
 - name: medaka_consensus_pipeline
   owner: iuc
   revisions:
+  - 2d54f4700496
   - 79e9a869f40e
   - a7228a7ea146
   - d9b6a4615626
@@ -46,6 +48,7 @@ tools:
   owner: iuc
   revisions:
   - 18505fe2bdb1
+  - 5972da718355
   - db25ec99c3ea
   - fc1f197b33ec
   tool_panel_section_id: nanopore

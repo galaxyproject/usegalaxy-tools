@@ -73,6 +73,7 @@ tools:
   revisions:
   - 0a507f4bd19a
   - 1233363389c1
+  - 915a96a29550
   - f1a5908ea2cb
   tool_panel_section_id: multiple_alignments
   tool_panel_section_label: Multiple Alignments
