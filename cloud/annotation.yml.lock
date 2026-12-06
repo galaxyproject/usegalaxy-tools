@@ -38,6 +38,7 @@ tools:
   owner: iuc
   revisions:
   - 507d59b036c5
+  - 56c8992e77a9
   - 7075b7a5441b
   - 8621b220c13e
   tool_panel_section_id: annotation
@@ -102,6 +103,7 @@ tools:
 - name: helixer
   owner: genouest
   revisions:
+  - 5c98dee86b88
   - a3586bccb95f
   - c2fc4ac35199
   - cef77c1fe708

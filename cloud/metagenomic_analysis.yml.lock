@@ -118,6 +118,7 @@ tools:
   - 15dba9749732
   - 1d97ddbc3464
   - 37ab2cfedac4
+  - 8550c4b62403
   - 9053a39d7994
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -127,6 +128,7 @@ tools:
   - 02a3a550751a
   - 0ae93aa4f8fe
   - 8165eab19456
+  - 9bc211a24285
   - f54e7b3da33c
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -138,6 +140,7 @@ tools:
   - 30a4bdf88e14
   - 53a019316350
   - 7209f32a9e9d
+  - 8b378cf02acd
   - 97b1540b4830
   - bef32ef81f43
   - e91d979deb87

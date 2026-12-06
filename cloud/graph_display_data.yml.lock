@@ -40,6 +40,7 @@ tools:
   - 717c6164fea4
   - 73b8cb5bddcd
   - 83c573f2e73c
+  - ac35afe595d4
   - c0b740d23adc
   - cfb0595f9842
   - e4790edb4299
@@ -79,6 +80,7 @@ tools:
 - name: bandage
   owner: iuc
   revisions:
+  - 5589b888ae50
   - 86ec2f06de3c
   - ddddce450736
   tool_panel_section_id: graph_display_data
@@ -131,6 +133,7 @@ tools:
   owner: bgruening
   revisions:
   - 1d2a478bb514
+  - 40097499798c
   - 553b147da4e9
   - 9276346ed061
   - b93fb28c785b
