@@ -9,6 +9,7 @@ tools:
   - 1b7e67168732
   - 59e9798010ce
   - d51310ab328a
+  - d6b86121783c
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: 2d_histogram_equalization
@@ -24,6 +25,7 @@ tools:
   - 2ee04d2ebdcf
   - 50fa6150e340
   - 699a5e9146b3
+  - fbbce5797b62
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: bfconvert
@@ -173,5 +175,6 @@ tools:
   owner: imgteam
   revisions:
   - 519fad2c552a
+  - a0e858fbc33e
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
