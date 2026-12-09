@@ -68,6 +68,14 @@ tools:
   owner: galaxyp
 - name: pyprophet_merge
   owner: galaxyp
+- name: pyprophet_score
+  owner: galaxyp
+- name: pyprophet_peptide
+  owner: galaxyp
+- name: pyprophet_protein
+  owner: galaxyp
+- name: pyprophet_export
+  owner: galaxyp
 - name: openms_fileconverter
   owner: galaxyp
 - name: openms_openswathmzmlfilecacher

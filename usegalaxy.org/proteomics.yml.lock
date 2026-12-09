@@ -276,6 +276,30 @@ tools:
   - a67b508b1dc5
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
+- name: pyprophet_score
+  owner: galaxyp
+  revisions:
+  - 77f068ba47dd
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: pyprophet_peptide
+  owner: galaxyp
+  revisions:
+  - 4504b3bc1eed
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: pyprophet_protein
+  owner: galaxyp
+  revisions:
+  - 2320f48209fc
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: pyprophet_export
+  owner: galaxyp
+  revisions:
+  - 3cf580bf28e2
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
 - name: openms_fileconverter
   owner: galaxyp
   revisions:
