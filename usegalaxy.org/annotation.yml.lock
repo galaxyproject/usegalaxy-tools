@@ -875,12 +875,20 @@ tools:
   owner: iuc
   revisions:
   - 7f622ac47f04
+  - bb7decfb1987
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: vg_giraffe
   owner: iuc
   revisions:
   - 479e4a566537
+  - cf118bb73873
+  tool_panel_section_id: annotation
+  tool_panel_section_label: Annotation
+- name: vg_autoindex
+  owner: iuc
+  revisions:
+  - a47bf360893e
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: bionym
