@@ -56,3 +56,21 @@ tools:
   owner: paul_wolfe
 - name: kstar_calculate
   owner: naegle_lab
+- name: thermo_raw_file_converter
+  owner: galaxyp
+- name: openms_idfileconverter
+  owner: galaxyp
+- name: openms_openswathassaygenerator
+  owner: galaxyp
+- name: openms_openswathdecoygenerator
+  owner: galaxyp
+- name: openms_openswathworkflow
+  owner: galaxyp
+- name: pyprophet_merge
+  owner: galaxyp
+- name: openms_fileconverter
+  owner: galaxyp
+- name: openms_openswathmzmlfilecacher
+  owner: galaxyp
+- name: dialignr
+  owner: galaxyp

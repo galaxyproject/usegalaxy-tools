@@ -240,3 +240,57 @@ tools:
   - 9cb372180df5
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
+- name: thermo_raw_file_converter
+  owner: galaxyp
+  revisions:
+  - 5c04f9decc01
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_idfileconverter
+  owner: galaxyp
+  revisions:
+  - 3fb82584edfd
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_openswathassaygenerator
+  owner: galaxyp
+  revisions:
+  - 2d51bb67d49c
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_openswathdecoygenerator
+  owner: galaxyp
+  revisions:
+  - ad792674eeff
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_openswathworkflow
+  owner: galaxyp
+  revisions:
+  - 9c4d0096a33a
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: pyprophet_merge
+  owner: galaxyp
+  revisions:
+  - a67b508b1dc5
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_fileconverter
+  owner: galaxyp
+  revisions:
+  - 4cca31e1621d
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_openswathmzmlfilecacher
+  owner: galaxyp
+  revisions:
+  - 8664f1c08183
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: dialignr
+  owner: galaxyp
+  revisions:
+  - fbbbf8c145fc
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
