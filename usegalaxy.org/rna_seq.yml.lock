@@ -59,6 +59,7 @@ tools:
   - ce3c9c1ac7ca
   - ce44c6f2ba38
   - ea04b737afa0
+  - ecd03f40ed91
   - f3a5f075498f
   - f9d49f5cb597
   tool_panel_section_id: rna_seq
@@ -151,6 +152,7 @@ tools:
   revisions:
   - 05f9e54d7e81
   - 0696db066a5b
+  - 095a01a4dd52
   - 2275d0688bca
   - 2a1ad8a533dc
   - 6a3a025714d3
