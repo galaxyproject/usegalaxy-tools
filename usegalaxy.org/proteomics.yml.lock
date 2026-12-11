@@ -249,7 +249,7 @@ tools:
 - name: openms_idfileconverter
   owner: galaxyp
   revisions:
-  - 3fb82584edfd
+  - 5c901e09d346
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_openswathassaygenerator
@@ -267,7 +267,7 @@ tools:
 - name: openms_openswathworkflow
   owner: galaxyp
   revisions:
-  - 9c4d0096a33a
+  - 1ef3da87eea5
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: pyprophet_merge
@@ -303,7 +303,7 @@ tools:
 - name: openms_fileconverter
   owner: galaxyp
   revisions:
-  - 4cca31e1621d
+  - e396ecee2c3d
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_openswathmzmlfilecacher
@@ -315,6 +315,6 @@ tools:
 - name: dialignr
   owner: galaxyp
   revisions:
-  - fbbbf8c145fc
+  - 5efa37a64fc1
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
