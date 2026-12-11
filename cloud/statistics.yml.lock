@@ -146,6 +146,7 @@ tools:
   owner: iuc
   revisions:
   - 4e25e18415c0
+  - 9d932a8123f5
   - f28678233baf
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
@@ -174,6 +175,7 @@ tools:
   owner: iuc
   revisions:
   - 4e73ea176c34
+  - a22d7edf60a2
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
 - name: anova

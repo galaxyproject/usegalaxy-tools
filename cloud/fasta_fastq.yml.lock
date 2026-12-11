@@ -272,5 +272,6 @@ tools:
   owner: iuc
   revisions:
   - bbc3d29a94e5
+  - fc2e3e4254db
   tool_panel_section_id: fasta_fastq
   tool_panel_section_label: FASTA/FASTQ

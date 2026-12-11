@@ -8,6 +8,7 @@ tools:
   revisions:
   - 146b508457e8
   - 6d5c8a6ceea0
+  - c07811cb662d
   - cfe8742b704e
   - eaa563bd535a
   - f2625d1efadd
@@ -198,12 +199,14 @@ tools:
   owner: iuc
   revisions:
   - 7f622ac47f04
+  - bb7decfb1987
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: vg_giraffe
   owner: iuc
   revisions:
   - 479e4a566537
+  - cf118bb73873
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: cpat

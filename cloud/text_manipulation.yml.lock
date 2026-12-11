@@ -86,6 +86,7 @@ tools:
   - 3284b72eef56
   - 8061668d0868
   - 8a19efbd2178
+  - d6f7793dc789
   tool_panel_section_id: text_manipulation
   tool_panel_section_label: Text Manipulation
 - name: text_processing
@@ -93,6 +94,7 @@ tools:
   revisions:
   - 30b60202d990
   - 3dc70b59608c
+  - 54b63b99ef63
   - 6073bb457ec0
   - 74a8bef53a00
   - 86755160afbf
@@ -138,6 +140,7 @@ tools:
   - 2040e4c2750a
   - 372967836e98
   - 6428adb323eb
+  - 9aa1bc43a839
   tool_panel_section_id: text_manipulation
   tool_panel_section_label: Text Manipulation
 - name: column_order_header_sort

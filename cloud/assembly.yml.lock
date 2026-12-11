@@ -141,6 +141,7 @@ tools:
   - 0346286a3b0a
   - 056f86469460
   - 0d0e8d0691c8
+  - 0fca204628d2
   - 67c0b6ecddc8
   - 7087d9a23185
   - 9c942221e135
@@ -157,6 +158,7 @@ tools:
   - 8e422c873d02
   - 936a1edffce8
   - 9491362ac1cd
+  - c77b2e6491a2
   - e33805ae8168
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
