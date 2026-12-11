@@ -218,6 +218,7 @@ tools:
   - de24438c9988
   - e27815e82dd4
   - e3c10e66ef8f
+  - e8d170cf2a46
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore
 - name: pycoqc

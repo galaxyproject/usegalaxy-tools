@@ -8,6 +8,7 @@ tools:
   revisions:
   - 77f7159d775a
   - 99e0ef91ea5e
+  - a0fcfa70972e
   - b1c2c210813c
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
@@ -18,6 +19,7 @@ tools:
   - 59e9798010ce
   - 6fecb8056a80
   - d51310ab328a
+  - d6b86121783c
   - f70b215d155c
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
@@ -28,6 +30,7 @@ tools:
   - 3df9f0a4bf34
   - 50fa6150e340
   - 699a5e9146b3
+  - fbbce5797b62
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: bfconvert
@@ -201,6 +204,7 @@ tools:
   owner: imgteam
   revisions:
   - 81b246085378
+  - 9dc2604377d5
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: plantseg
@@ -347,6 +351,7 @@ tools:
   owner: imgteam
   revisions:
   - 519fad2c552a
+  - a0e858fbc33e
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: coordinates_of_roi
@@ -630,6 +635,7 @@ tools:
 - name: clip_image
   owner: imgteam
   revisions:
+  - 0cbf5ff4c9ec
   - 53be9a7f94a6
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
@@ -637,11 +643,13 @@ tools:
   owner: imgteam
   revisions:
   - 8fa86f0ebca2
+  - 909f08a54af5
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: bioformats2raw
   owner: imgteam
   revisions:
+  - 2e5ee1a6aa65
   - 51ff1667c499
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging

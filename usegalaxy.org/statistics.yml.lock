@@ -148,6 +148,7 @@ tools:
   owner: iuc
   revisions:
   - 4e25e18415c0
+  - 9d932a8123f5
   - f28678233baf
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
@@ -176,6 +177,7 @@ tools:
   owner: iuc
   revisions:
   - 4e73ea176c34
+  - a22d7edf60a2
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
 - name: anova
@@ -263,17 +265,20 @@ tools:
   owner: iuc
   revisions:
   - 6bd88f32bec0
+  - aa561b4694be
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
 - name: mic_50_90_reporting
   owner: iuc
   revisions:
+  - 047a21c1c364
   - 9beee2242f59
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
 - name: mic_50_90_verify_report
   owner: iuc
   revisions:
+  - 2fe4042b896f
   - 5b72c2578f70
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
