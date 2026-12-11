@@ -16,6 +16,7 @@ tools:
   owner: imgteam
   revisions:
   - 99e0ef91ea5e
+  - a0fcfa70972e
   - b1c2c210813c
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging

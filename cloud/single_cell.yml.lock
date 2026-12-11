@@ -555,17 +555,20 @@ tools:
   owner: iuc
   revisions:
   - 769d815e4b0d
+  - 93af7fea5363
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: baredsc_combine_1d
   owner: iuc
   revisions:
   - 5b7c81b35b89
+  - e24be7144f91
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: baredsc_2d
   owner: iuc
   revisions:
+  - 58916f637975
   - a90f8efe08b4
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -573,6 +576,7 @@ tools:
   owner: iuc
   revisions:
   - 02fc39c8610d
+  - d8e00c24523d
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: velocyto_cli

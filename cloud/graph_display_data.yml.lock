@@ -80,6 +80,7 @@ tools:
 - name: bandage
   owner: iuc
   revisions:
+  - 4e0e492c941c
   - 5589b888ae50
   - 86ec2f06de3c
   - ddddce450736
@@ -105,6 +106,7 @@ tools:
   revisions:
   - 0cc7a80463b9
   - 26f2fe7e53a1
+  - 82c3cef796c3
   - 9ec9c22767c8
   - bbc035c67df6
   - c4fb391275a0

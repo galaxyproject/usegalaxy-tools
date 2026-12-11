@@ -72,6 +72,7 @@ tools:
   owner: iuc
   revisions:
   - 396cce609c04
+  - bf9938a283fa
   - eae7ee167917
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -139,6 +140,7 @@ tools:
   - 28bc8c01b193
   - 30a4bdf88e14
   - 53a019316350
+  - 5693893ea4e6
   - 7209f32a9e9d
   - 8b378cf02acd
   - 97b1540b4830
@@ -473,6 +475,7 @@ tools:
 - name: mmuphin
   owner: iuc
   revisions:
+  - 8aaba7a16a0f
   - b8d8b2210ecc
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -524,6 +527,7 @@ tools:
   owner: iuc
   revisions:
   - 1f688befbcdf
+  - 357e8878b7cd
   - 558456ba633f
   - 56ff60ec416d
   tool_panel_section_id: metagenomic_analysis

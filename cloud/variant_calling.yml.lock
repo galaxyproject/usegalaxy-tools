@@ -6,6 +6,7 @@ tools:
 - name: snpfreqplot
   owner: iuc
   revisions:
+  - 0da107d4a52b
   - 3d0adeee3f2b
   - e362b3143cde
   tool_panel_section_id: variant_calling
