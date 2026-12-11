@@ -53,10 +53,10 @@ fi
 TOOL_SOURCE_STORE_PARALLEL=1
 
 # Galaxy images that build a tool source store bundle, keyed by the directory under tool_source_store/ the bundle is
-# published in. A server only loads a bundle whose index schema hash matches its own, and the hash changes whenever a
-# Galaxy release changes the tool index model, so each Galaxy version that the CVMFS clients run needs its own bundle.
-# Galaxy picks the newest compatible bundle from any directory one level below its `external_store_directory`, so the
-# directory names are free. An empty image means the image that installs the tools ($GALAXY_DOCKER_IMAGE, patched if
+# published in. A server loads a bundle of its own tool index schema revision that has every kind of data it reads,
+# which a bundle built by a newer Galaxy of that revision has too, but it prefers the bundle built with its own index
+# model, so each Galaxy version that the CVMFS clients run gets its own bundle. Galaxy picks from any directory one level
+# below its `external_store_directory`, so the directory names are free. An empty image means the image that installs the tools ($GALAXY_DOCKER_IMAGE, patched if
 # GALAXY_PATCH_FILE is set). When a version is dropped here, delete its directory on the Stratum 0 too, or servers of
 # that version keep loading its stale bundle, which lacks every tool installed since.
 declare -A TOOL_SOURCE_STORE_IMAGES=(
