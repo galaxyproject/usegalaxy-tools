@@ -240,3 +240,81 @@ tools:
   - 9cb372180df5
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
+- name: thermo_raw_file_converter
+  owner: galaxyp
+  revisions:
+  - 5c04f9decc01
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_idfileconverter
+  owner: galaxyp
+  revisions:
+  - 5c901e09d346
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_openswathassaygenerator
+  owner: galaxyp
+  revisions:
+  - 2d51bb67d49c
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_openswathdecoygenerator
+  owner: galaxyp
+  revisions:
+  - ad792674eeff
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_openswathworkflow
+  owner: galaxyp
+  revisions:
+  - 1ef3da87eea5
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: pyprophet_merge
+  owner: galaxyp
+  revisions:
+  - a67b508b1dc5
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: pyprophet_score
+  owner: galaxyp
+  revisions:
+  - 77f068ba47dd
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: pyprophet_peptide
+  owner: galaxyp
+  revisions:
+  - 4504b3bc1eed
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: pyprophet_protein
+  owner: galaxyp
+  revisions:
+  - 2320f48209fc
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: pyprophet_export
+  owner: galaxyp
+  revisions:
+  - 3cf580bf28e2
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_fileconverter
+  owner: galaxyp
+  revisions:
+  - e396ecee2c3d
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: openms_openswathmzmlfilecacher
+  owner: galaxyp
+  revisions:
+  - 8664f1c08183
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
+- name: dialignr
+  owner: galaxyp
+  revisions:
+  - 5efa37a64fc1
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
