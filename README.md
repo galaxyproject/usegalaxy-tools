@@ -123,7 +123,14 @@ changes an older server would misread, never on a release branch. A server picks
 model, otherwise the newest compatible one, from the directories under its `external_store_directory`, so no server
 configuration names the version. So a `-auto` image whose index model changed keeps loading its version's bundle, or,
 when the change added a capability, the `dev/` bundle once `dev` has the change too; and a version just added to
-`TOOL_SOURCE_STORE_IMAGES` loads the `dev/` bundle until a deploy publishes its own. The bundles are
+`TOOL_SOURCE_STORE_IMAGES` loads the `dev/` bundle until a deploy publishes its own.
+
+Two Galaxy changes do need the bundles rebuilt before servers running the new image can start: a new tool index
+capability (data the server reads that older bundles lack) and an index schema revision bump. A deploy rebuilds the
+bundles only when it installs tools, so rebuild them by hand with *Actions → Deploy tools to CVMFS → Run workflow*,
+choosing the repository. That runs the same build without installing tools and publishes it; untick *publish* to only
+build and check the bundles. A server that has no compatible bundle names each rejected bundle and its missing
+capabilities when it refuses to start. The bundles are
 built by `build_tool_source_stores`, which runs Galaxy's `scripts/tool_source/populate_store.py` from each image, and
 `store="cvmfs_<name>"` is set on the `<toolbox>` root of `shed_tool_conf.xml` if it is not there yet. Builds are
 incremental: only tools whose files changed since the previous publish are re-parsed. The `v1/` directory holds the
