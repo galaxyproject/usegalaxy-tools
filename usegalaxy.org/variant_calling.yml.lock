@@ -12,6 +12,7 @@ tools:
 - name: snpfreqplot
   owner: iuc
   revisions:
+  - 0da107d4a52b
   - 1062d6ad6503
   - 3d0adeee3f2b
   - dc51db22310c

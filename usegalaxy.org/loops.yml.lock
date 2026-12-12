@@ -8,6 +8,7 @@ tools:
   revisions:
   - 6901f429a17b
   - b5cdd891df86
+  - c09173267367
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_variationloop
@@ -15,6 +16,7 @@ tools:
   revisions:
   - 02a7321cae72
   - 209a453f3585
+  - 854fb680cf0b
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_geneloop
@@ -22,17 +24,20 @@ tools:
   revisions:
   - 509a7a2a8b59
   - c32a5970c6e5
+  - e03f9e6fb292
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_assemblyloop
   owner: nekrut
   revisions:
   - 602fc9409590
+  - b3c64e0096fd
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_chrom_align
   owner: nekrut
   revisions:
+  - 0a44c6b2a321
   - 17461e1c0482
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
@@ -40,18 +45,21 @@ tools:
   owner: nekrut
   revisions:
   - 29fa48290727
+  - a478591bbf91
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_metaloop
   owner: nekrut
   revisions:
   - 96ccae7030f9
+  - a599cbe8f144
   tool_panel_section_id: loops
   tool_panel_section_label: Loops
 - name: focaloop_query
   owner: nekrut
   revisions:
   - b3c048eb2df3
+  - ca7f1a7f0a3b
   - cc683b342a2d
   tool_panel_section_id: loops
   tool_panel_section_label: Loops

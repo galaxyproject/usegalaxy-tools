@@ -116,6 +116,7 @@ tools:
   owner: iuc
   revisions:
   - 27d65c78863c
+  - 46c598786f28
   - b11b3ac48bb9
   - bfae8da6082c
   tool_panel_section_id: metagenomic_analysis
@@ -595,6 +596,7 @@ tools:
   - 31c6d107e7a5
   - 79706f10d680
   - 8237a0f225db
+  - 967ee92fe467
   - e88b731dad59
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -605,6 +607,7 @@ tools:
   - a00df747f03c
   - a6fd47ecbff8
   - c2803012bbb3
+  - e0278f2f6612
   - f131572be91e
   - fc6c328c292f
   tool_panel_section_id: metagenomic_analysis
@@ -615,6 +618,7 @@ tools:
   - 12fb63b5f63f
   - 2bdd84912a2b
   - a293a742194f
+  - c3ff995d7955
   - d7e9a3c41657
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -625,6 +629,7 @@ tools:
   - 1a6cdf55390f
   - 1f688befbcdf
   - 289b3807e80c
+  - 357e8878b7cd
   - 558456ba633f
   - 56ff60ec416d
   - 740fd2d16a28
@@ -640,6 +645,7 @@ tools:
   revisions:
   - 080ea153677c
   - 2d35528d2141
+  - 4e32fa42da5e
   - 4e5e73d03f0d
   - 5e5a999ffaa9
   tool_panel_section_id: metagenomic_analysis
@@ -647,6 +653,7 @@ tools:
 - name: humann_split_stratified_table
   owner: iuc
   revisions:
+  - 31232a771bcd
   - 64bc7acc22a9
   - 6fcb8ac37a3e
   - 97f7bb0851e7
@@ -660,6 +667,7 @@ tools:
   - 172920f67a84
   - 714d5a28cc5c
   - aabf8cfb8fef
+  - b165ba436bc8
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: combine_metaphlan2_humann2
@@ -852,6 +860,7 @@ tools:
   - 4d9445dff47b
   - 53691cc6af0f
   - 53a019316350
+  - 5693893ea4e6
   - 7209f32a9e9d
   - 8b378cf02acd
   - 97b1540b4830
@@ -1034,6 +1043,7 @@ tools:
   owner: iuc
   revisions:
   - 396cce609c04
+  - bf9938a283fa
   - eae7ee167917
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -1065,6 +1075,7 @@ tools:
   - 1d97ddbc3464
   - 37ab2cfedac4
   - 7834132949bc
+  - 8550c4b62403
   - 9053a39d7994
   - fae7f5912485
   tool_panel_section_id: metagenomic_analysis
@@ -1167,6 +1178,7 @@ tools:
 - name: metasbt_index
   owner: iuc
   revisions:
+  - d10469c7d3d5
   - dff5f0dd17eb
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -1174,6 +1186,7 @@ tools:
   owner: iuc
   revisions:
   - 14515a211bd9
+  - b208a38b32b3
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: cami_amber_add
@@ -1330,6 +1343,7 @@ tools:
 - name: mmuphin
   owner: iuc
   revisions:
+  - 8aaba7a16a0f
   - b8d8b2210ecc
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
