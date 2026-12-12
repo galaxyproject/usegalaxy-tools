@@ -375,6 +375,7 @@ tools:
   owner: iuc
   revisions:
   - 9bdf73d60011
+  - b58529ebacb2
   - f2932a38fddc
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -700,6 +701,7 @@ tools:
   revisions:
   - 59d308975e63
   - 6d5c8a6ceea0
+  - c07811cb662d
   - cfe8742b704e
   - eaa563bd535a
   - f2625d1efadd
@@ -896,5 +898,6 @@ tools:
   revisions:
   - 34d975c34cfb
   - 3d3ef2fc2bd0
+  - c7bab49cb6b1
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation

@@ -21,6 +21,7 @@ tools:
   revisions:
   - 2d24e59a351a
   - b95435276746
+  - c152e233a82b
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
 - name: tabular_to_fasta
