@@ -113,6 +113,7 @@ tools:
   - cfc412b91a57
   - da25e82a51a8
   - ff02cf8f66f0
+  - ff04a9ac5b46
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: ggplot2_point
@@ -137,6 +138,7 @@ tools:
   - 1d2a478bb514
   - 40097499798c
   - 553b147da4e9
+  - 72b317268335
   - 9276346ed061
   - b93fb28c785b
   tool_panel_section_id: graph_display_data
