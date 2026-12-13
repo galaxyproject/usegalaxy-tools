@@ -410,6 +410,7 @@ tools:
 - name: data_manager_kaiju
   owner: iuc
   revisions:
+  - 3a3c8f760060
   - d89783920192
   tool_panel_section_id: data_managers
   tool_panel_section_label: Data Managers
