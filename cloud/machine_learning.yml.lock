@@ -239,6 +239,7 @@ tools:
   owner: bgruening
   revisions:
   - 625a129225f7
+  - 64f5a8bc84ec
   - 6cf2a66c46f1
   - ac87f91582d3
   - cb2cfcaf6ba8
@@ -271,6 +272,7 @@ tools:
   - 1bdac8249aa1
   - 2468c4e3baed
   - 3f47455838a9
+  - 6005522c68a0
   - 88bd281cdf65
   - dcbfe6ed593b
   tool_panel_section_id: machine_learning
@@ -281,6 +283,7 @@ tools:
   - 5bcf779d901f
   - 83b406104228
   - a79e439ac817
+  - a88c21ab1cf1
   - dd786bc16fdb
   - f02b9a8fd24c
   tool_panel_section_id: machine_learning
@@ -289,6 +292,7 @@ tools:
   owner: bgruening
   revisions:
   - 191eac3065de
+  - 75ed937689aa
   - 9452bddf21bd
   - a432f7a41307
   - b7c7c9da1f82
@@ -383,6 +387,7 @@ tools:
   - 40097499798c
   - 553b147da4e9
   - 5f9c0e99016f
+  - 72b317268335
   - 9276346ed061
   - b93fb28c785b
   tool_panel_section_id: machine_learning
@@ -404,6 +409,7 @@ tools:
   - 4a1addf7cc1e
   - 7f782e69afd0
   - 8a82f0a52e73
+  - a769c525958e
   - fbf485fc2d30
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
