@@ -648,3 +648,9 @@ tools:
   - 4540857b40e0
   tool_panel_section_id: data_managers
   tool_panel_section_label: Data Managers
+- name: data_manager_alphapeptdeep_models
+  owner: galaxyp
+  revisions:
+  - c147a32f03f8
+  tool_panel_section_id: data_managers
+  tool_panel_section_label: Data Managers
