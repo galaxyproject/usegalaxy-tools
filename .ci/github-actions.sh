@@ -7,9 +7,15 @@ set -euo pipefail
 # The workflows in .github/workflows/ set:
 #   PUBLISH       'false' for the PR test install, 'true' for the post-merge deploy
 #   COMMIT_RANGE  the range to look for changed .lock files in
+# or, to rebuild the tool source store bundles without installing tools (see rebuild_tool_source_stores):
+#   TOOL_SOURCE_STORE_REBUILD_REPO  the CVMFS repository whose bundles to rebuild, e.g. cloud.galaxyproject.org
 
 # Set this variable to 'true' to publish on successful installation
 : ${PUBLISH:=false}
+
+# When set, install no tools: rebuild every tool source store bundle of this CVMFS repository, and publish them if
+# $PUBLISH is true.
+: ${TOOL_SOURCE_STORE_REBUILD_REPO:=}
 
 # Range passed to `git diff` to detect changed tool files. The default is for running by hand on a PR branch; the
 # workflows pass an explicit range, since after a merge there is nothing left to diff against origin/main.
@@ -53,10 +59,10 @@ fi
 TOOL_SOURCE_STORE_PARALLEL=1
 
 # Galaxy images that build a tool source store bundle, keyed by the directory under tool_source_store/ the bundle is
-# published in. A server only loads a bundle whose index schema hash matches its own, and the hash changes whenever a
-# Galaxy release changes the tool index model, so each Galaxy version that the CVMFS clients run needs its own bundle.
-# Galaxy picks the newest compatible bundle from any directory one level below its `external_store_directory`, so the
-# directory names are free. An empty image means the image that installs the tools ($GALAXY_DOCKER_IMAGE, patched if
+# published in. A server loads a bundle of its own tool index schema revision that has every kind of data it reads,
+# which a bundle built by a newer Galaxy of that revision has too, but it prefers the bundle built with its own index
+# model, so each Galaxy version that the CVMFS clients run gets its own bundle. Galaxy picks from any directory one level
+# below its `external_store_directory`, so the directory names are free. An empty image means the image that installs the tools ($GALAXY_DOCKER_IMAGE, patched if
 # GALAXY_PATCH_FILE is set). When a version is dropped here, delete its directory on the Stratum 0 too, or servers of
 # that version keep loading its stale bundle, which lacks every tool installed since.
 declare -A TOOL_SOURCE_STORE_IMAGES=(
@@ -506,8 +512,10 @@ function abort_transaction() {
 
 
 function publish_transaction() {
+    local tag="${1:-tools-${GIT_COMMIT:0:7}}"
+    local message="${2:-Automated tool installation for commit ${GIT_COMMIT}}"
     log "Publishing transaction on $REPO"
-    exec_on "cvmfs_server publish -a 'tools-${GIT_COMMIT:0:7}' -m 'Automated tool installation for commit ${GIT_COMMIT}' ${REPO}"
+    exec_on "cvmfs_server publish -a '${tag}' -m '${message}' ${REPO}"
     CVMFS_TRANSACTION_UP=false
     PUBLISH_COMPLETE=true
     log "Published ${REPO} for commit ${GIT_COMMIT}"
@@ -823,7 +831,10 @@ function post_install() {
     #    exec_on "find '${OVERLAYFS_UPPER}${CONDA_PATH##*${REPO}}/envs' -maxdepth 1 -mindepth 1 -type d -print0 | xargs -0 --no-run-if-empty -I_ENVPATH_ ln -s '${CONDA_PATH}/bin/deactivate' '_ENVPATH_/bin/deactivate'" || true
     #    exec_on "find '${OVERLAYFS_UPPER}${CONDA_PATH##*${REPO}}/envs' -maxdepth 1 -mindepth 1 -type d -print0 | xargs -0 --no-run-if-empty -I_ENVPATH_ ln -s '${CONDA_PATH}/bin/conda' '_ENVPATH_/bin/conda'" || true
     #fi
-    [ -n "${WORKDIR:-}" ] && exec_on rm -rf "$WORKDIR"
+    # Not `[ ] && rm`: without a WORKDIR (a bundle rebuild) that would be the function's failing exit status
+    if [ -n "${WORKDIR:-}" ]; then
+        exec_on rm -rf "$WORKDIR"
+    fi
 }
 
 
@@ -928,6 +939,43 @@ function copy_upper_to_stratum0() {
 }
 
 
+# Rebuild every tool source store bundle of $TOOL_SOURCE_STORE_REBUILD_REPO from its current shed tool conf, without
+# installing tools, and publish them if $PUBLISH is true. A deploy rebuilds the bundles only when it installs tools, so
+# run this (Actions -> Deploy tools to CVMFS -> Run workflow) when a Galaxy image in $TOOL_SOURCE_STORE_IMAGES no longer
+# accepts its published bundle: after Galaxy added a tool index capability or bumped its index schema revision. The
+# populator then re-parses every tool; otherwise only tools whose files changed, i.e. none.
+function rebuild_tool_source_stores() {
+    REPO="$TOOL_SOURCE_STORE_REBUILD_REPO"
+    [ -n "${REPO_USERS[$REPO]:-}" ] || log_exit_error "Unknown CVMFS repository: ${REPO}"
+    $USE_LOCAL_OVERLAYFS || log_exit_error 'Rebuilding tool source stores requires USE_LOCAL_OVERLAYFS'
+    # A deploy builds the dev/ bundle with the patched image, which only a Galaxy run creates
+    [ -z "$GALAXY_PATCH_FILE" ] || log_exit_error 'Rebuilding tool source stores does not support GALAXY_PATCH_FILE'
+    set_repo_vars
+    summary "### Rebuilding the tool source stores of \`${REPO}\`"
+    summary
+    summary "$($PUBLISH && echo 'The rebuilt bundles **will be published**.' || echo 'The rebuilt bundles will be discarded.')"
+    summary
+    mount_overlay
+    if $GALAXY_DOCKER_IMAGE_PULL; then
+        exec_on docker pull "$GALAXY_DOCKER_IMAGE"
+    fi
+    point_shed_conf_at_tool_source_store
+    build_tool_source_stores
+    post_install
+    if $PUBLISH; then
+        start_ssh_control
+        begin_transaction 600
+        copy_upper_to_stratum0
+        publish_transaction "tool-source-stores-${RUN_ID}" "Rebuilt tool source stores in run ${RUN_ID}"
+        stop_ssh_control
+        summary "### :white_check_mark: Published the rebuilt bundles to \`${REPO}\`"
+    else
+        summary '### :white_check_mark: Rebuilt the bundles, nothing published'
+    fi
+    unmount_overlay
+}
+
+
 function do_install_local() {
     mount_overlay
     run_galaxy
@@ -985,6 +1033,10 @@ function report_outcome() {
 
 function main() {
     load_repo_configs
+    if [ -n "$TOOL_SOURCE_STORE_REBUILD_REPO" ]; then
+        rebuild_tool_source_stores
+        return 0
+    fi
     detect_changes
     set_repo_vars
     setup_ephemeris
