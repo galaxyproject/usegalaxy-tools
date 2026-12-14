@@ -654,3 +654,9 @@ tools:
   - c147a32f03f8
   tool_panel_section_id: data_managers
   tool_panel_section_label: Data Managers
+- name: data_manager_build_bracken_database
+  owner: iuc
+  revisions:
+  - 174a754bd3b6
+  tool_panel_section_id: data_managers
+  tool_panel_section_label: Data Managers
