@@ -82,3 +82,5 @@ tools:
   owner: galaxyp
 - name: dialignr
   owner: galaxyp
+- name: openms_targetedfileconverter
+  owner: galaxyp
