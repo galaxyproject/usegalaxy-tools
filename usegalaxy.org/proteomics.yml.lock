@@ -320,3 +320,9 @@ tools:
   - 5efa37a64fc1
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
+- name: openms_targetedfileconverter
+  owner: galaxyp
+  revisions:
+  - 04c9b3087c61
+  tool_panel_section_id: proteomics
+  tool_panel_section_label: Proteomics
