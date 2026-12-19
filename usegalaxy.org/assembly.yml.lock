@@ -54,6 +54,7 @@ tools:
   owner: iuc
   revisions:
   - 6de3e77073ad
+  - d8a24ac0c3e4
   - dfefaf2bab95
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -125,6 +126,7 @@ tools:
   revisions:
   - 11e5408fd238
   - 868053394d61
+  - fbe0be7dcfab
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: rnaspades
@@ -285,6 +287,7 @@ tools:
   - 21e491ad532a
   - 4e0e492c941c
   - 5589b888ae50
+  - 855c9a83bfb4
   - 86ec2f06de3c
   - 94fe43e75ddc
   - b2860df42e16
@@ -408,6 +411,7 @@ tools:
   - 0d0e8d0691c8
   - 0fca204628d2
   - 2b16ba799da9
+  - 3564aad9edde
   - 511e5e3cd55e
   - 67c0b6ecddc8
   - 7087d9a23185
@@ -435,6 +439,7 @@ tools:
   - cfc412b91a57
   - da25e82a51a8
   - ff02cf8f66f0
+  - ff04a9ac5b46
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: pretext_graph
@@ -443,6 +448,7 @@ tools:
   - 1c2ebb81a211
   - 36ce83a739f2
   - 408ece2e4647
+  - 61ac10a8d54b
   - 75b4a2298714
   - 8e422c873d02
   - 936a1edffce8
@@ -737,6 +743,7 @@ tools:
   - 27d750de596d
   - 27f0ed5cbd33
   - 8f821f9b8567
+  - c7c5538015c7
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: kmindex
@@ -765,6 +772,7 @@ tools:
   revisions:
   - 03bc0b982ec9
   - 62c7a15750a0
+  - c41bfa3238ec
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: canu

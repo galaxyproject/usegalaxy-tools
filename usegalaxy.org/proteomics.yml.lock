@@ -275,6 +275,7 @@ tools:
 - name: pyprophet_merge
   owner: galaxyp
   revisions:
+  - 39f0763ea246
   - a67b508b1dc5
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
@@ -282,24 +283,28 @@ tools:
   owner: galaxyp
   revisions:
   - 77f068ba47dd
+  - b372b8d78da5
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: pyprophet_peptide
   owner: galaxyp
   revisions:
   - 4504b3bc1eed
+  - cbfe96c3953e
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: pyprophet_protein
   owner: galaxyp
   revisions:
   - 2320f48209fc
+  - c78ad4f8642e
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: pyprophet_export
   owner: galaxyp
   revisions:
   - 3cf580bf28e2
+  - be0d30a12d07
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_fileconverter
@@ -317,6 +322,7 @@ tools:
 - name: dialignr
   owner: galaxyp
   revisions:
+  - 0bde09a2c4fe
   - 5efa37a64fc1
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
