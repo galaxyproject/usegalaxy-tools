@@ -23,12 +23,14 @@ tools:
   - 35b6fe4d481c
   - 6de175c1f6ef
   - 788a4bac4a11
+  - 7a5044dc5312
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: xcms_fillpeaks
   owner: lecorguille
   revisions:
   - 26d77e9ceb49
+  - 3eef3a08dc31
   - 564d6ab0cf18
   - a8d866a71ba1
   - bb9ee352fce0
@@ -41,6 +43,7 @@ tools:
   - 2b676d5eb848
   - 3820e3f3b1cb
   - 71572faf938e
+  - 9058994d714f
   - a151d2cf27fb
   - d45a786cbc40
   tool_panel_section_id: metabolomics
@@ -48,6 +51,7 @@ tools:
 - name: xcms_merge
   owner: lecorguille
   revisions:
+  - 20f8fc2ed3c4
   - 58b5a4b6e1da
   - 5bd125a3f3b0
   - 6d475a389abc
@@ -61,6 +65,7 @@ tools:
   - 33c0ca93f3ee
   - 8242376d9f35
   - aa252eec9229
+  - aab4629eae48
   - ba20f926a460
   - d2b82d89f848
   tool_panel_section_id: metabolomics
@@ -71,6 +76,7 @@ tools:
   - 3990a65b45a4
   - 6550698fe60f
   - 734dfb2af03a
+  - 8f9ddc80b992
   - b02d1992a43a
   - f5d51091cf84
   tool_panel_section_id: metabolomics
@@ -167,6 +173,7 @@ tools:
   - 46f13a609b3e
   - 4ea32e46b2d6
   - 94eb263cfab4
+  - cd9dfe647c4a
   - cdab04a1d1d7
   - e13c7bc91c63
   tool_panel_section_id: metabolomics
@@ -175,6 +182,7 @@ tools:
   owner: lecorguille
   revisions:
   - 024974037c4e
+  - 1676f41f5201
   - 8846a03995d3
   - 9291271ec4d9
   - c8bef8f6a1cb
@@ -189,6 +197,7 @@ tools:
   - 2a2850fdf29e
   - 444e3ed135e3
   - 773aea6651d2
+  - 93874049fd5e
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: idchoice

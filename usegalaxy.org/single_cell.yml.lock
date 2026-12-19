@@ -10,6 +10,7 @@ tools:
   - 3081ff5c84a3
   - 3b5ef3b00cdd
   - 4338bf96809e
+  - 4d68f9b44905
   - 5c3ebe2adc77
   - 6bd82ed14acd
   - 6c145a6868cc
@@ -37,6 +38,7 @@ tools:
   - 5a5468c0d26f
   - 62acdd96d4a0
   - 6adf98e782f3
+  - 6e2994f0005e
   - 6f5349dd5c49
   - 70fa84e99463
   - 7647e5cd1b8b
@@ -71,6 +73,7 @@ tools:
   - d636ce5cde16
   - f87ed6503715
   - fc0321c000a3
+  - fdb54cb7b2d4
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: scanpy_normalize
@@ -79,6 +82,7 @@ tools:
   - 146ae5d70b47
   - 2b6498d4c8c6
   - 4766556db52c
+  - 48b7224d2067
   - 4bda4412b8c2
   - 51d945eab1e1
   - 5342ce58cd1e
@@ -110,6 +114,7 @@ tools:
   - 6f83f8fd381f
   - 795751257d82
   - 8983e7a04ba7
+  - a708e07294be
   - a84a73471be7
   - aaa5da8e73a9
   - b2df381a6004
@@ -140,6 +145,7 @@ tools:
   - c65fce500915
   - d18e7a6e5cd4
   - e66884b1c1a5
+  - f1cc1472b29a
   - fe8f16c594ec
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -149,6 +155,7 @@ tools:
   - 0cb889db0910
   - 32c5c85cbc12
   - 4009b2de324d
+  - 7a2b61080088
   - 7a6655aa6eb2
   - 83609ef746e9
   - 87d9511249cf
@@ -179,6 +186,7 @@ tools:
   - d0a337ddf062
   - d330b3082107
   - d9ae58b926fc
+  - f62458f27e34
   - fb9e030ffae4
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -192,6 +200,7 @@ tools:
   - 383dcb0500f9
   - 39e945f0b2c1
   - 3a9aee9e3551
+  - 3b71f2175163
   - 6f0d0c784f09
   - 8d71879034eb
   - 9301df6f892d
@@ -204,6 +213,7 @@ tools:
 - name: anndata_manipulate
   owner: iuc
   revisions:
+  - 1776f874d8ae
   - 3d748954434b
   - 43cb7b5a6fe7
   - 4f52a1835164
@@ -228,6 +238,7 @@ tools:
   - 27f120c69246
   - 4b0adaa31c95
   - 4c9fa3c63d9e
+  - 594213ddb0a9
   - 59be31ac9dc3
   - 70228646a181
   - 7784821452ac

@@ -561,6 +561,7 @@ tools:
   owner: iuc
   revisions:
   - 56236acaad45
+  - 8ab9fd43e4c6
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: staramr
@@ -1025,6 +1026,7 @@ tools:
   revisions:
   - 05e819a6ad33
   - 0689d28fecdf
+  - 764a077e97c9
   - 99ff9221182c
   - afee33334a63
   - b5a7583b8db0
@@ -1083,6 +1085,7 @@ tools:
 - name: drep_compare
   owner: iuc
   revisions:
+  - 2168984584b5
   - 7f7689a53f0a
   - cef09cb5eaff
   - e5dc009367ef
@@ -1093,6 +1096,7 @@ tools:
   owner: iuc
   revisions:
   - 0ae93aa4f8fe
+  - 2a780211e10e
   - 76b57044069d
   - 8165eab19456
   - 9bc211a24285
@@ -1140,6 +1144,7 @@ tools:
 - name: sylph_query
   owner: bgruening
   revisions:
+  - 05f1aa173ba0
   - 826ba8a06889
   - d2a4c2cb8779
   tool_panel_section_id: metagenomic_analysis
@@ -1147,6 +1152,7 @@ tools:
 - name: sylph_profile
   owner: bgruening
   revisions:
+  - 11fb4dee7278
   - 6c1ac7640090
   - 6d7b96dcbdab
   tool_panel_section_id: metagenomic_analysis
@@ -1165,6 +1171,7 @@ tools:
   revisions:
   - 71e221c4906c
   - 9294e401b70a
+  - 9ac4ec9f29aa
   - dd4979c23e35
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
