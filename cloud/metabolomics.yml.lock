@@ -71,11 +71,13 @@ tools:
   revisions:
   - 35b6fe4d481c
   - 788a4bac4a11
+  - 7a5044dc5312
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: xcms_plot_chromatogram
   owner: lecorguille
   revisions:
+  - 1676f41f5201
   - 9291271ec4d9
   - d26d886f48a3
   tool_panel_section_id: metabolomics
@@ -85,11 +87,13 @@ tools:
   revisions:
   - 3990a65b45a4
   - 734dfb2af03a
+  - 8f9ddc80b992
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: xcms_merge
   owner: lecorguille
   revisions:
+  - 20f8fc2ed3c4
   - 8372531e6c92
   - ae28a753a6f8
   tool_panel_section_id: metabolomics
@@ -98,6 +102,7 @@ tools:
   owner: lecorguille
   revisions:
   - 3820e3f3b1cb
+  - 9058994d714f
   - a151d2cf27fb
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
@@ -105,12 +110,14 @@ tools:
   owner: lecorguille
   revisions:
   - 33c0ca93f3ee
+  - aab4629eae48
   - ba20f926a460
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: checkformat
   owner: ethevenot
   revisions:
+  - c2336d0d7e7c
   - e7c5811ec12f
   - f19a3307db9b
   tool_panel_section_id: metabolomics
@@ -126,6 +133,7 @@ tools:
 - name: xcms_fillpeaks
   owner: lecorguille
   revisions:
+  - 3eef3a08dc31
   - 564d6ab0cf18
   - a8d866a71ba1
   tool_panel_section_id: metabolomics

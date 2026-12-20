@@ -15,6 +15,7 @@ tools:
 - name: 2d_histogram_equalization
   owner: imgteam
   revisions:
+  - 890fa2e84b26
   - 99e0ef91ea5e
   - a0fcfa70972e
   - b1c2c210813c
