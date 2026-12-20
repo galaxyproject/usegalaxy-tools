@@ -48,6 +48,7 @@ tools:
   revisions:
   - 05e819a6ad33
   - 0689d28fecdf
+  - 764a077e97c9
   - afee33334a63
   - b5a7583b8db0
   - c942af70a4fc
@@ -128,6 +129,7 @@ tools:
   revisions:
   - 02a3a550751a
   - 0ae93aa4f8fe
+  - 2a780211e10e
   - 8165eab19456
   - 9bc211a24285
   - f54e7b3da33c
@@ -359,6 +361,7 @@ tools:
 - name: sylph_profile
   owner: bgruening
   revisions:
+  - 11fb4dee7278
   - 6c1ac7640090
   - 6d7b96dcbdab
   tool_panel_section_id: metagenomic_analysis

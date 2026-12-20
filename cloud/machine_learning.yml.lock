@@ -35,6 +35,7 @@ tools:
   owner: bgruening
   revisions:
   - 7b21a9b5922f
+  - 8bfbe260751f
   - 9958188c6195
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -55,6 +56,7 @@ tools:
 - name: plotly_regression_performance_plots
   owner: bgruening
   revisions:
+  - 24ae09c7446d
   - 389227fa1864
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
