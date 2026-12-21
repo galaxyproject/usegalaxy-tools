@@ -214,6 +214,7 @@ tools:
   revisions:
   - 12038f59c0f4
   - 1427494ebdab
+  - 274a301456b3
   - 3897eaadfbff
   - 4b796b58938b
   - 4e4f9c001b11
@@ -230,6 +231,7 @@ tools:
 - name: bcftools_query
   owner: iuc
   revisions:
+  - 19a80871406f
   - 1dc6f1ac7f32
   - 31a1b89eab9b
   - 3b1b51e1fcba
@@ -252,6 +254,7 @@ tools:
   - 283911fe7e1a
   - 2ee1392161a6
   - 46727367e2f5
+  - 5144afe6f09d
   - 5c232a738c74
   - 66520720289f
   - 6cf13a657cf6
@@ -273,6 +276,7 @@ tools:
   - 3f62d4939d54
   - 403553ae19f6
   - 56b2ff2b3eb0
+  - 747a2a4788de
   - 8a885a1a92ea
   - 8e01baf41774
   - 95815a0bb307
@@ -286,6 +290,7 @@ tools:
   revisions:
   - 13fe5ac0fe2e
   - 1da985043619
+  - 417c6219863f
   - 52e80e381c79
   - 633588f5cf1b
   - 8899a6d50699
@@ -311,6 +316,7 @@ tools:
   - 5d6653c989cb
   - 656a916779fe
   - 6ca7c55a27e8
+  - 81a72593ca26
   - a892912c09d5
   - abafcb875ba6
   - bc199fd136f8
@@ -330,6 +336,7 @@ tools:
   - 2a7d7ee53975
   - 45076ee0438a
   - 59fa8742285e
+  - 67a3f5d12855
   - 98d5499ead46
   - abc3ced31cd1
   - c2ab91a0d506
@@ -347,6 +354,7 @@ tools:
   - 5801eff9ac7e
   - 5e9fb41c56a4
   - 6ee0065a5eef
+  - 899bd339a365
   - 89be90465e11
   - 912a8ff07fc9
   - bf06b66ab5c2
@@ -368,6 +376,7 @@ tools:
   - bdc67eeb0bc9
   - cb681f21e670
   - d80872078a09
+  - d9c6429c4e54
   - f44f646aa172
   - fa65af07ce7d
   tool_panel_section_id: vcf_bcf
@@ -375,6 +384,7 @@ tools:
 - name: bcftools_merge
   owner: iuc
   revisions:
+  - 0e4612d64817
   - 27026ed52654
   - 3e0e55c628b8
   - 52f6b7ac3739
@@ -400,6 +410,7 @@ tools:
   - 39bca000353d
   - 3d21f507fc5d
   - 57f36434474f
+  - 600cd370f073
   - 60e73d60fe1a
   - 63aabc920911
   - 6de9e8a3619b
@@ -413,6 +424,7 @@ tools:
   revisions:
   - 126441030fe2
   - 1fd34b10d28e
+  - 207af464af51
   - 26657b72001e
   - 444e6a756c35
   - 450a265f92e8
@@ -440,6 +452,7 @@ tools:
   - 94e91cca87b2
   - 99f4a81a47be
   - a12844ca467a
+  - ad7b95044187
   - daacf86ef5c5
   - ecb9cfd7b005
   tool_panel_section_id: vcf_bcf
@@ -450,6 +463,7 @@ tools:
   - '388983871932'
   - 591cc8518033
   - 7aea930ab6cc
+  - 7c06486b49c3
   - 89a5368babd2
   - 999c1918479b
   - 9c0028888512
@@ -468,6 +482,7 @@ tools:
   - 2331ddcbd5aa
   - 3b7b1fe7b937
   - 4db0695a6fc7
+  - 5648e20da6aa
   - 8057cf55fa41
   - 982bc0e518c8
   - 9ef52d95114b
@@ -489,6 +504,7 @@ tools:
   - 2c53c8974cb3
   - 42345cc2c76e
   - 62a46e731ea1
+  - 66cd5fb09d5b
   - 6d735d8f0861
   - 75becf493cd3
   - 776ad0b21536
@@ -509,6 +525,7 @@ tools:
   - 685f181d5378
   - 7ca6120cb2a4
   - 7cea7c7bf203
+  - 84c4553b9e7d
   - a20d6492132d
   - b8e9da766b0f
   - cacc9970727a
@@ -551,6 +568,7 @@ tools:
   - c3c930926708
   - d144af39073a
   - d40d4bf05718
+  - fe45c716f830
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_plugin_mendelian
@@ -560,6 +578,7 @@ tools:
   - 8f5962c43868
   - 98664595dedf
   - a54d72e559a8
+  - a6b73c111a12
   - a9547524b473
   - ab7c07ed8726
   - af36eb5418fe
@@ -582,6 +601,7 @@ tools:
   - 56556e1267de
   - 5660b21a0dbd
   - 61b171ed53b5
+  - 6744dc94cf1f
   - a0c219ecb5e7
   - bf533509c5b6
   - cd06642e9c20
@@ -604,6 +624,7 @@ tools:
   - be6b217710af
   - c08a369cfd10
   - c450406f722b
+  - cdd71e249d2f
   - dadbd61dc4cf
   - f2f5d45e3bca
   tool_panel_section_id: vcf_bcf
@@ -614,6 +635,7 @@ tools:
   - 11af7fce71cf
   - 262bba5b90ef
   - 394dbf428c7b
+  - 3a94ee25cb6c
   - 681bdf1e22ff
   - 6a5fa818bd0d
   - 76609128aef7
@@ -639,6 +661,7 @@ tools:
   - 635532ff1ac9
   - 6d35a3780bfd
   - 75a85c76c9c6
+  - 99d5ae58b50b
   - b2d1b7dda2b7
   - ccb83bf54de0
   - f1cf96bb95c6
@@ -654,6 +677,7 @@ tools:
   - 5d98fe06e4ae
   - 701e01819e52
   - 793ae03deb13
+  - 8329ce3bd639
   - 8b260d252ff4
   - be4ec896d051
   - cb7928fcd126
@@ -671,6 +695,7 @@ tools:
   - 242753783b68
   - 2c80b0d6bde0
   - 318fe1d30b8f
+  - 37be67b57024
   - 42ea0834eacb
   - 77e0bd62b554
   - 8c3ff4ef1190
@@ -712,6 +737,7 @@ tools:
   - 6b6eaa54a4ff
   - 7291189e98b4
   - 7887b9d94c05
+  - 8455c03cce2b
   - 8bb5efd7a3dd
   - c14b33ab15d8
   - cfd81f17580b
@@ -721,6 +747,7 @@ tools:
 - name: bcftools_plugin_fixploidy
   owner: iuc
   revisions:
+  - 0da7c4f3908b
   - 26b8544f015e
   - '365325116147'
   - 63f55d6d027d
@@ -750,6 +777,7 @@ tools:
   - 91c1e57d5c7f
   - 9243f0e24906
   - b303ce48d7d3
+  - bde1bb470feb
   - d1ffe13f696e
   - fd1030bc93d9
   tool_panel_section_id: vcf_bcf

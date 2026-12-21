@@ -75,6 +75,7 @@ tools:
   - 46ae58b1d792
   - 4e70d88adf2f
   - 602fb8e63aa7
+  - 6a35c8abd895
   - 94170eee0ad8
   - c5a90fa4b8dd
   - cc217867028e
@@ -245,6 +246,7 @@ tools:
   - b095c69eab5b
   - b0f07e3d6f07
   - d129c3d0e920
+  - ebb952b8da2e
   - fea9e5d3fb28
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -898,6 +900,7 @@ tools:
   revisions:
   - 34d975c34cfb
   - 3d3ef2fc2bd0
+  - 884938afc2ca
   - c7bab49cb6b1
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation

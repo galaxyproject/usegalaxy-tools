@@ -394,6 +394,7 @@ tools:
   owner: iuc
   revisions:
   - 047a20d4258f
+  - 6ab8e3a6373a
   tool_panel_section_id: sam_bam
   tool_panel_section_label: SAM/BAM
 - name: samtools_ampliconclip
@@ -423,6 +424,7 @@ tools:
   - 5854d0da92b4
   - ab04d9a08de8
   - b1a8d09e5a82
+  - c1ddb1298f37
   tool_panel_section_id: sam_bam
   tool_panel_section_label: SAM/BAM
 - name: samtools_coverage

@@ -121,6 +121,7 @@ tools:
 - name: homer_annotatepeaks
   owner: iuc
   revisions:
+  - 6678ce2c961f
   - dcd291aeb8a9
   tool_panel_section_id: chip_seq
   tool_panel_section_label: ChIP-seq
