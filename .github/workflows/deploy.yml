@@ -2,6 +2,10 @@
 # reported back as a comment on the merged PR, since by then nobody is watching the PR's checks.
 #
 # Retry a failed deploy with Actions -> Deploy tools to CVMFS -> the failed run -> "Re-run failed jobs".
+#
+# Run by hand (Actions -> Deploy tools to CVMFS -> Run workflow), the rebuild-tool-source-stores job instead rebuilds
+# one repository's tool source store bundles without installing tools. It lives in this workflow because the
+# cvmfs-publish runner group only runs this workflow (see docs/self-hosted-runner.md).
 name: Deploy tools to CVMFS
 
 # pull_request_target rather than pull_request: a fork-originated pull_request event gets no secrets and a read-only
@@ -20,6 +24,19 @@ on:
       - 'usegalaxy.org/**'
       - 'test.galaxyproject.org/**'
       - 'cloud/**'
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: CVMFS repository whose tool source store bundles to rebuild
+        type: choice
+        options:
+          - test.galaxyproject.org
+          - main.galaxyproject.org
+          - cloud.galaxyproject.org
+      publish:
+        description: Publish the rebuilt bundles (otherwise only build and check them)
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -30,7 +47,7 @@ permissions:
 
 jobs:
   deploy:
-    if: github.event.pull_request.merged == true
+    if: github.event_name == 'pull_request_target' && github.event.pull_request.merged == true
     runs-on:
       group: cvmfs-publish
       labels: cvmfs
@@ -122,5 +139,49 @@ jobs:
         if: always() && env.CI_LOG_DIR != ''
         with:
           name: galaxy-log
+          path: ${{ env.CI_LOG_DIR }}
+          if-no-files-found: ignore
+
+  # A deploy rebuilds the tool source store bundles only when it installs tools. When Galaxy adds a tool index
+  # capability or bumps its index schema revision, servers running the new image reject the published bundles until
+  # they are rebuilt (see README "Tool source store"), so this rebuilds them on demand.
+  rebuild-tool-source-stores:
+    # Dispatch can be started by anyone with write access; only main's (reviewed) code runs with the Stratum 0 key.
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on:
+      group: cvmfs-publish
+      labels: cvmfs
+    environment: cvmfs-publish
+    permissions:
+      contents: read
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Start ssh-agent with the Stratum 0 key
+        env:
+          STRATUM0_SSH_KEY: ${{ secrets.STRATUM0_SSH_KEY }}
+        run: |
+          eval "$(ssh-agent -s)"
+          echo "SSH_AUTH_SOCK=$SSH_AUTH_SOCK" >> "$GITHUB_ENV"
+          echo "SSH_AGENT_PID=$SSH_AGENT_PID" >> "$GITHUB_ENV"
+          printf '%s\n' "$STRATUM0_SSH_KEY" | ssh-add -
+
+      - name: Rebuild tool source stores
+        env:
+          TOOL_SOURCE_STORE_REBUILD_REPO: ${{ inputs.repo }}
+          PUBLISH: ${{ inputs.publish }}
+        run: .ci/github-actions.sh
+
+      - name: Stop ssh-agent
+        if: always()
+        run: ssh-agent -k || true
+
+      - name: Upload Galaxy log
+        uses: actions/upload-artifact@v7
+        if: always() && env.CI_LOG_DIR != ''
+        with:
+          name: tool-source-store-log
           path: ${{ env.CI_LOG_DIR }}
           if-no-files-found: ignore
