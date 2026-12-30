@@ -121,7 +121,11 @@ schema matches its own, and that schema changes between releases. A server picks
 the directories under its `external_store_directory`, so no server configuration names the version. The bundles are
 built by `build_tool_source_stores`, which runs Galaxy's `scripts/tool_source/populate_store.py` from each image, and
 `store="cvmfs_<name>"` is set on the `<toolbox>` root of `shed_tool_conf.xml` if it is not there yet. Builds are
-incremental: only tools whose files changed since the previous publish are re-parsed. The `v1/` directory holds the
+incremental: tools whose files or applicable patches changed since the previous publish are re-parsed. The
+`TOOL_PATCH_COLLECTIONS` setting in `.ci/repos.conf` pins the public patch collection commit and Galaxy's collection
+digest for each opted-in CVMFS repository. The builder mounts the collection read-only and checks its digest and
+patch policy in the bundle manifest before publishing. Test's own `cvmfs_test` store opts in. Its next tool deploy
+builds bundles with that collection. The `v1/` directory holds the
 single bundle published before there was one per version; it is no longer updated, and only seeds new version
 directories. When a Galaxy version is dropped from `TOOL_SOURCE_STORE_IMAGES`, delete its directory on the Stratum 0,
 otherwise servers still running that version keep loading a bundle that lacks every tool installed since.

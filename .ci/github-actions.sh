@@ -843,13 +843,24 @@ function point_shed_conf_at_tool_source_store() {
 # overlay). Must run before post_install, whose chmod makes the manifest (created 0600 by Galaxy versions without
 # galaxyproject/galaxy's permission fix) readable on clients.
 function build_tool_source_stores() {
-    local subdir image
+    local subdir image patch_revision patch_digest patch_dir=''
+    read -r patch_revision patch_digest <<< "${TOOL_PATCH_COLLECTIONS[$REPO]:-}"
+    if [ -n "$patch_revision" ]; then
+        if [[ ! "$patch_revision" =~ ^[0-9a-f]{40}$ || ! "$patch_digest" =~ ^[0-9a-f]{64}$ ]]; then
+            log_exit_error "Invalid tool patch collection pin for ${REPO}: expected a commit and collection digest"
+        fi
+        log "Staging public tool patch collection ${patch_revision} for ${REPO}"
+        patch_dir=$(mktemp -d -p "$RUN_DIR" tool-patches.XXXXXX)
+        git init --quiet "$patch_dir"
+        git -C "$patch_dir" fetch --quiet --no-tags --depth 1 https://github.com/galaxyproject/tool-patches.git "$patch_revision"
+        git -C "$patch_dir" checkout --quiet --detach FETCH_HEAD
+    fi
     for subdir in $(printf '%s\n' "${!TOOL_SOURCE_STORE_IMAGES[@]}" | sort); do
         image="${TOOL_SOURCE_STORE_IMAGES[$subdir]:-$GALAXY_DOCKER_IMAGE}"
         if [ "$image" != "$GALAXY_DOCKER_IMAGE" ] && $GALAXY_DOCKER_IMAGE_PULL; then
             exec_on docker pull "$image"
         fi
-        build_tool_source_store "$subdir" "$image"
+        build_tool_source_store "$subdir" "$image" "$patch_dir" "$patch_digest"
     done
 }
 
@@ -857,7 +868,7 @@ function build_tool_source_stores() {
 # Build the bundle in tool_source_store/$1 with Galaxy image $2. The previous bundle is in the overlay lower layer at
 # the same path, so the populator only re-parses tools whose files changed.
 function build_tool_source_store() {
-    local subdir="$1" image="$2"
+    local subdir="$1" image="$2" patch_dir="$3" patch_digest="$4"
     local shed_tool_conf="${OVERLAYFS_MOUNT}${SHED_TOOL_CONFIG##*${REPO}}"
     local store_root="${OVERLAYFS_MOUNT}${TOOL_SOURCE_STORE_ROOT##*${REPO}}"
     local bundle_dir="${store_root}/${subdir}"
@@ -885,6 +896,17 @@ galaxy:
     ${TOOL_SOURCE_STORE_NAME}:
       url: sqlite:///${TOOL_SOURCE_STORE_ROOT}/${subdir}/${TOOL_SOURCE_STORE_NAME}.sqlite
 EOF
+    local -a patch_mount=() patch_check=()
+    if [ -n "$patch_dir" ]; then
+        cat >> "${TOOL_SOURCE_STORE_TMPDIR}/galaxy.yml" <<'EOF'
+  tool_patch_paths:
+    - /tool_patches
+  tool_patch_reproducibility: ordinary_inputs
+  tool_patch_dependency_changes: true
+EOF
+        patch_mount=(-v "${patch_dir}:/tool_patches:ro")
+        patch_check=(--patch-digest "$patch_digest")
+    fi
     # A Galaxy that loads the bundle's index does not load tools missing from it at all, so the bundle must cover every
     # tool in the conf. The populator exits 1 if any tool could not be stored or indexed; that fails the run, after the
     # check below has listed the missing tools in the summary.
@@ -894,6 +916,7 @@ EOF
         --name "${CONTAINER_NAME}-tool-source-store" \
         -v "${OVERLAYFS_MOUNT}:/cvmfs/${REPO}" \
         -v "${TOOL_SOURCE_STORE_TMPDIR}:/tool_source_store" \
+        "${patch_mount[@]}" \
         --workdir /galaxy/server \
         "$image" ./.venv/bin/python scripts/tool_source/populate_store.py \
             --config /tool_source_store/galaxy.yml --target "$TOOL_SOURCE_STORE_NAME" --parallel "$TOOL_SOURCE_STORE_PARALLEL" \
@@ -907,10 +930,10 @@ EOF
         "${bundle_dir}/${TOOL_SOURCE_STORE_NAME}.sqlite" \
         || log_error "VACUUM of the tool source store failed, publishing it unvacuumed"
     summary_exec "Tool source store ${TOOL_SOURCE_STORE_NAME} (${subdir})" \
-        python3 .ci/check_tool_source_store.py --built-after "$build_started" \
+        python3 .ci/check_tool_source_store.py --built-after "$build_started" "${patch_check[@]}" \
         "$bundle_dir" "$TOOL_SOURCE_STORE_NAME" "$shed_tool_conf"
     # summary_exec swallows the exit status, so repeat the (cheap) check to make failure fatal
-    python3 .ci/check_tool_source_store.py --built-after "$build_started" \
+    python3 .ci/check_tool_source_store.py --built-after "$build_started" "${patch_check[@]}" \
         "$bundle_dir" "$TOOL_SOURCE_STORE_NAME" "$shed_tool_conf" >/dev/null \
         || log_exit_error "Tool source store check failed for ${subdir}/"
     [ "$populate_rc" -eq 0 ] || log_exit_error "populate_store.py in ${image} exited with code ${populate_rc}"

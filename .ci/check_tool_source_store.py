@@ -7,7 +7,7 @@ tool in the shed_tool_conf. Fails when the database or manifest is missing or st
 entry references a source row that does not exist, or a tool in the conf is not in the index. Prints a short summary
 for the run log, and the missing tools by name.
 
-Usage: check_tool_source_store.py [--built-after ISO8601] BUNDLE_DIR STORE_NAME SHED_TOOL_CONF
+Usage: check_tool_source_store.py [--built-after ISO8601] [--patch-digest DIGEST] BUNDLE_DIR STORE_NAME SHED_TOOL_CONF
 """
 
 from __future__ import annotations
@@ -53,6 +53,7 @@ def parse_timestamp(value: str) -> datetime:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--built-after", type=parse_timestamp, help="fail unless the manifest was written after this time")
+    parser.add_argument("--patch-digest", help="require the public tool patch collection with this digest and bundle policy")
     parser.add_argument("bundle_dir", type=Path)
     parser.add_argument("store")
     parser.add_argument("conf")
@@ -103,6 +104,21 @@ def main() -> int:
         problems.append(f"manifest store {manifest['store']!r} != {store!r}")
     if args.built_after and parse_timestamp(manifest["built_at"]) < args.built_after:
         problems.append(f"manifest built_at {manifest['built_at']} predates this build ({args.built_after.isoformat()})")
+    if args.patch_digest is not None:
+        patches = manifest.get("tool_patches") or {}
+        collections = patches.get("collections") or []
+        if (
+            len(collections) != 1
+            or collections[0].get("name") != "galaxyproject/tool-patches"
+            or collections[0].get("digest") != args.patch_digest
+        ):
+            problems.append(f"manifest does not record galaxyproject/tool-patches at digest {args.patch_digest}")
+        else:
+            print(f"tool patches:        {collections[0]['name']} {collections[0]['version']} ({args.patch_digest})")
+        if patches.get("policy") != {"reproducibility": "ordinary_inputs", "dependency_changes": True}:
+            problems.append("manifest does not record the configured tool patch policy")
+        if patches != payload["index"].get("tool_patch_collections"):
+            problems.append("manifest patch summary differs from the index")
     if payload["schema_hash"] != manifest["tool_index_schema_hash"]:
         problems.append(f"index schema hash {payload['schema_hash']} != manifest {manifest['tool_index_schema_hash']}")
     if len(versions) != snapshot["versioned_entry_count"]:
