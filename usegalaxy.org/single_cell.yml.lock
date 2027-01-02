@@ -6,6 +6,7 @@ tools:
 - name: scanpy_inspect
   owner: iuc
   revisions:
+  - 1d105764045b
   - 27c054e8d949
   - 3081ff5c84a3
   - 3b5ef3b00cdd
@@ -37,6 +38,7 @@ tools:
   - 40812a65a78b
   - 5a5468c0d26f
   - 62acdd96d4a0
+  - 6521c3fcd57c
   - 6adf98e782f3
   - 6e2994f0005e
   - 6f5349dd5c49
@@ -68,6 +70,7 @@ tools:
   - 8cb783c81905
   - 92a189c299d4
   - a03ff8633507
+  - a35ebdeda226
   - aa0059118fb9
   - b409c2486353
   - d636ce5cde16
@@ -81,6 +84,7 @@ tools:
   revisions:
   - 146ae5d70b47
   - 2b6498d4c8c6
+  - 43b0a4171145
   - 4766556db52c
   - 48b7224d2067
   - 4bda4412b8c2
@@ -108,6 +112,7 @@ tools:
   - 3e4e1cf73d98
   - 49ce1315722c
   - 4d8f983cd751
+  - 5062f1f80b16
   - 635795e8e2d4
   - 64ff3ef24fae
   - 6acb08931836
@@ -138,6 +143,7 @@ tools:
   - 974bb00b2f43
   - 9fb627495ec2
   - a39040ae0a38
+  - bcb7d5f1ed60
   - be0d45c46e97
   - bf2017df9837
   - c2ef03559dc6

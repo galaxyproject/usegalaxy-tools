@@ -278,6 +278,7 @@ tools:
 - name: 2d_filter_segmentation_by_features
   owner: imgteam
   revisions:
+  - ac6b6537676c
   - ea6dae3f10a2
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging

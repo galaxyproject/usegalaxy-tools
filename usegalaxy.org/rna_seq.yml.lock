@@ -161,6 +161,7 @@ tools:
   - 71bacea10eee
   - 8fe98f7094de
   - 9a882d108833
+  - a340e8e2d3d1
   - b060944b3989
   - cd9874cb9019
   - d027d1f4984e
@@ -189,6 +190,7 @@ tools:
   - d5659efd66aa
   - d8d32326fbfb
   - de21b616f03a
+  - e0e98d4a08cb
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
 - name: cummerbund
