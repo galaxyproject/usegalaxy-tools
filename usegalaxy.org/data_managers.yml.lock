@@ -129,6 +129,7 @@ tools:
   - 8367be242f35
   - 8c533e19b697
   - 90b4d4f0a3a4
+  - d63f044acc6d
   - e4b4837f06f5
   - e9ee4d074d5d
   tool_panel_section_id: data_managers
@@ -137,6 +138,7 @@ tools:
   owner: iuc
   revisions:
   - 174a754bd3b6
+  - 43a51d7cbbcb
   - 5c8a23ccb14a
   - 84cc0dc92b0c
   tool_panel_section_id: data_managers

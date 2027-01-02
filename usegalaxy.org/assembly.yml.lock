@@ -25,6 +25,7 @@ tools:
   - 53dd00a4ab68
   - 54a68f38cf3f
   - 81bc4c8bcf10
+  - 863f8a3da86f
   - 8c2167481e72
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -91,6 +92,7 @@ tools:
   - 9942ffb676fe
   - a96f3ad4e0d8
   - ab208c87d973
+  - d714c3bb3642
   - de387b2b2803
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
